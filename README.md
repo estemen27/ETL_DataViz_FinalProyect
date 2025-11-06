@@ -22,8 +22,6 @@ El objetivo es **mostrar mediante un DashBoard informacion relacionada a futboli
 ## Instalación y Ejecución
 ### 1️Clonar el repositorio
 ```bash
-git clone https://github.com/juangomcar/Bigdata-SoccerMarketAnalytics.git
-cd Bigdata-SoccerMarketAnalytics
 2️Levantar el entorno con Docker
 bash
 Copiar código
